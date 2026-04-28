@@ -1,0 +1,11 @@
+{
+  "name": "utility-multi-tenant-ai-notes-system-with-api-and-authentication-cli",
+  "version": "1.0.0",
+  "bin": {
+    "utility": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  }
+}
